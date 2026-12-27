@@ -17,7 +17,7 @@
   - `03` Analysis commentary (1–2 paragraphs per question)
   - `04` Key Insights Summary (1-page executive overview)
   - `05` Supporting visualisations (condition distribution, monthly admissions trend, insurer billing comparison, and doctor performance ranking)
-- **Folder / Link:** `[Add link to your SQL folder or separate repo]`
+
 
 ## Core Skills
 - Data modelling and relationship building

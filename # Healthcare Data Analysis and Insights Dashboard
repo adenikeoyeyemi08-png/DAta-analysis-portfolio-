@@ -1,34 +1,20 @@
-# Project Overview
+# Healthcare Data Analysis and Insights Dashboard
 
-### 1. Power BI Dashboard
-- **Tool:** Power BI Desktop (`.pbix`)
-- **Technical Implementation:**
-  - **Data Modelling:** Established relationships between tables to build a clean schema for accurate dashboards and insights.
-  - **Calculated Columns:** Created custom columns to extend the data model for deeper analysis.
-  - **Measures:** Applied both explicit and implicit DAX measures for dynamic aggregations and KPIs.
-  - **Visualizations:** Built interactive reports with slicers and clean dashboard layouts.
+### Project Overview
 
-### 2. Healthcare Patient Records — SQL Server Analysis (Q1–Q18)
-- **Tool:** SQL Server (T-SQL) / SSMS
-- **Scope:** 18 analytical queries across Aggregations, Subqueries, CTEs, and Window Functions covering patient demographics, clinical outcomes, hospital operations, billing, and doctor performance.
-- **Deliverables (01–05):**
-  - `01` Annotated SQL script (`.sql`)
-  - `02` Un-truncated CSV/Excel query exports
-  - `03` Analysis commentary (1–2 paragraphs per question)
-  - `04` Key Insights Summary (1-page executive overview)
-  - `05` Supporting visualisations (condition distribution, monthly admissions trend, insurer billing comparison, and doctor performance ranking)
+This project involves the analysis of a healthcare dataset containing 10,000 patient records,
+the purpose is t0 explore patient information,identify trends in medical conditions,examine hospital
+activitivies.
 
+### Data Source
 
-## Core Skills
-- Data modelling and relationship building
-- DAX (Calculated columns and explicit/implicit measures)
-- Data cleaning and transformation
-- Interactive dashboard design and visual analytics
+The dataset I used for this project is a healthcare dataset containing 10,000 patient records.It includes 
+information on patient demography,medical conditions,hospital activities,billing and insurance 
+providers.
 
+### Tools
 
-  ## Connect with me
-  
-   github:[adenikeoyeyemi08-png](http://github.com/adenikeoyeyemi08-png)
+- Excel - Data Cleaning
+- SQL Server| Data Analysis
+- PowerBI - Create Reports
 
- 
-  
